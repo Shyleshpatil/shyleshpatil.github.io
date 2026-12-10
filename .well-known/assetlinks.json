@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shyleshpatil.documentwallet",
+      "sha256_cert_fingerprints": [
+        "D2:4B:1A:1D:16:1A:18:35:68:1F:F8:E4:BF:BB:7B:D4:94:41:BA:A4:E0:17:C1:71:70:2D:2E:2B:BD:AA:1D:3A"
+      ]
+    }
+  }
+]
